@@ -8,3 +8,5 @@ __pycache__/
 # Secrets and local MLflow runs
 .env
 mlruns/
+# Kaggle data - do not share it; get it again with: python src/get_data.py
+data/train.csv
